@@ -35,6 +35,10 @@ java -cp out LabTests
 
 <img width="1214" height="380" alt="image" src="https://github.com/user-attachments/assets/0fa6e782-5c60-4800-bd39-4756f60afd0e" />
 
+uml diagram
+
+<img width="2380" height="600" alt="umldiagram" src="https://github.com/user-attachments/assets/f6ceae23-7b5f-4bee-b96f-c6fbbef0d0ee" />
+
 ## 3. Design and debugging
 
 ### Why can getArtist() return the original object?
