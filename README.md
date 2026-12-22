@@ -1,10 +1,8 @@
 # Assignment 2 — Playlist
 
-## 1. Program and diagram
+## 1. What program does
 
 This Java program organizes songs into playlists. Each `Song` has an `Artist` and keeps track of its plays and likes. A `Playlist` stores songs in an array to keep them in order. When two playlists share a song, playing it from either playlist increases the same play count.
-
-![UML diagram of Playlist, Song and Artist](docs/classes.png)
 
 ## 2. Compile and run
 
@@ -22,15 +20,20 @@ javac -d out src/*.java
 java -cp out Main
 ```
 
-![Main output](docs/screenshots/main.png)
-
 **Run all tests**
 
 ```sh
 java -cp out LabTests
 ```
+### Screenshots
 
-![LabTests output showing all tests passing](docs/screenshots/labtest.png)
+**Main output**
+
+<img width="1226" height="440" alt="main" src="https://github.com/user-attachments/assets/1f4f21f5-17d8-417a-813f-ce20ad20f313" />
+
+**All tests passing**
+
+<img width="1214" height="380" alt="image" src="https://github.com/user-attachments/assets/0fa6e782-5c60-4800-bd39-4756f60afd0e" />
 
 ## 3. Design and debugging
 
