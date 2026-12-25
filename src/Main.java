@@ -1,13 +1,13 @@
 public class Main {
     public static void main(String[] args) {
         Artist a1 = new Artist("Fakemink", "cloudRap", 2018);
-        Artist a2 = new Artist("Drake Musician", "hip-hop", 2020);
+        Artist a2 = new Artist("Lana del ray", "hip-hop", 2021);
         Artist invalidArtist = new Artist(null, null, 1800);
 
-        Song s1 = new Song("FaceToFace", a1, 96);
-        Song s2 = new Song("Milk&Honey", a1, 124);
-        Song s3 = new Song("PassionFruit", a2, 298);
-        Song s4 = new Song("Amir", a2, 195);
+        Song s1 = new Song("Night, blooming jasmine", a1, 96);
+        Song s2 = new Song("Ultraviolence", a2, 124);
+        Song s3 = new Song("Young and beautiful", 298);
+        Song s4 = new Song("Ilyas", a2, 195);
         Song invalidSong = new Song(null, null, -10);
 
         System.out.println("Invalid artist: " + invalidArtist);
